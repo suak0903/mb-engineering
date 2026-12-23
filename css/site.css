@@ -571,26 +571,18 @@ body:has(#demobar) .foot{padding-bottom:96px}
 }
 @media (hover:none),(pointer:coarse){.karte:hover .karte__bild img{transform:none}.btn:hover{background:var(--accent);color:var(--accent-ink)}}
 /* startbild-hell */
-.hero{color:var(--hell-ink);background:#dfe8ef}
-.hero__bg img{filter:brightness(1.5) saturate(.95) contrast(.92)}
-.hero__bg::after{background:linear-gradient(90deg,rgba(240,245,249,.86) 0%,rgba(240,245,249,.72) 38%,rgba(240,245,249,.18) 72%,rgba(240,245,249,.1) 100%),linear-gradient(180deg,rgba(240,245,249,.72) 0%,rgba(240,245,249,0) 24%)}
-.hero__claim{color:#34424f}
-.hero__name em{color:#285580}
-.hero__satz{color:#16202a}
-.hero .btn{background:#1f4a73;border-color:#1f4a73;color:#fff}
-.hero .btn:hover{background:#163755;color:#fff}
-.hero .btn--ghost{background:rgba(255,255,255,.55);border-color:#1f4a73;color:#143350}
-.hero .btn--ghost:hover{background:#fff;color:#143350}
-.hero .stein{background:rgba(255,255,255,.62);border-color:rgba(255,255,255,.85)}
-.hero .stein--blau{background:rgba(51,102,153,.78);border-color:rgba(255,255,255,.6)}
-.hero .stein--stahl{background:rgba(172,176,176,.72);border-color:rgba(255,255,255,.7)}
+.hero__bg img{filter:none}
+.hero__bg::after{background:none}
+.hero__claim,.hero__name,.hero__name em,.hero__satz{color:#fff;text-shadow:0 1px 3px rgba(11,16,22,.75),0 0 14px rgba(11,16,22,.6),0 2px 34px rgba(11,16,22,.75)}
+.hero__claim,.hero__name{font-weight:300}
+.hero__satz{font-weight:500}
+.hero .btn--ghost{background:rgba(11,16,22,.5);border-color:rgba(255,255,255,.75);color:#fff}
+.hero .btn--ghost:hover{background:rgba(11,16,22,.72);color:#fff}
+.hero .stein{background:rgba(255,255,255,.3);border-color:rgba(255,255,255,.55)}
+.hero .stein--blau{background:rgba(51,102,153,.8);border-color:rgba(255,255,255,.45)}
+.hero .stein--stahl{background:rgba(172,176,176,.55);border-color:rgba(255,255,255,.5)}
 .hero .stein img{filter:none}
-body:has(.hero) .nav:not(.scrolled):not(.menu-open){color:var(--hell-ink)}
-body:has(.hero) .nav:not(.scrolled):not(.menu-open)::before{background:linear-gradient(rgba(240,245,249,.8),rgba(240,245,249,0))}
-body:has(.hero) .nav:not(.scrolled):not(.menu-open) :is(.nav__in>a,.nav__in>a *,.nav__links a,.burger,button){color:var(--hell-ink)}
-body:has(.hero) .nav:not(.scrolled):not(.menu-open) .burger span{background:var(--hell-ink)}
-body:has(.hero) .nav:not(.scrolled):not(.menu-open) .lang{border-color:rgba(11,16,22,.4)!important}
-body:has(.hero) .nav:not(.scrolled):not(.menu-open) .burger{border-color:rgba(11,16,22,.4)}
-body:has(.hero) .nav:not(.scrolled):not(.menu-open) .nav__links a[aria-current]{border-bottom-color:#1f4a73}
-@media (max-width:900px){.hero__bg::after{background:linear-gradient(180deg,rgba(240,245,249,.6) 0%,rgba(240,245,249,.3) 24%,rgba(240,245,249,.8) 46%,rgba(240,245,249,.8) 82%,rgba(240,245,249,.55) 100%)}}
+body:has(.hero) .nav:not(.scrolled):not(.menu-open)::before{background:none}
+body:has(.hero) .nav:not(.scrolled):not(.menu-open) :is(.brand span,.nav__links a,.lang){text-shadow:0 1px 3px rgba(11,16,22,.6),0 1px 14px rgba(11,16,22,.6)}
+body:has(.hero) .nav:not(.scrolled):not(.menu-open) .brand img{filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
 /* ende startbild-hell */
