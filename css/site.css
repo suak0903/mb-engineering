@@ -570,3 +570,27 @@ body:has(#demobar) .foot{padding-bottom:96px}
   .reveal{opacity:1;transform:none}
 }
 @media (hover:none),(pointer:coarse){.karte:hover .karte__bild img{transform:none}.btn:hover{background:var(--accent);color:var(--accent-ink)}}
+/* startbild-hell */
+.hero{color:var(--hell-ink);background:#dfe8ef}
+.hero__bg img{filter:brightness(1.5) saturate(.95) contrast(.92)}
+.hero__bg::after{background:linear-gradient(90deg,rgba(240,245,249,.86) 0%,rgba(240,245,249,.72) 38%,rgba(240,245,249,.18) 72%,rgba(240,245,249,.1) 100%),linear-gradient(180deg,rgba(240,245,249,.72) 0%,rgba(240,245,249,0) 24%)}
+.hero__claim{color:#34424f}
+.hero__name em{color:#285580}
+.hero__satz{color:#16202a}
+.hero .btn{background:#1f4a73;border-color:#1f4a73;color:#fff}
+.hero .btn:hover{background:#163755;color:#fff}
+.hero .btn--ghost{background:rgba(255,255,255,.55);border-color:#1f4a73;color:#143350}
+.hero .btn--ghost:hover{background:#fff;color:#143350}
+.hero .stein{background:rgba(255,255,255,.62);border-color:rgba(255,255,255,.85)}
+.hero .stein--blau{background:rgba(51,102,153,.78);border-color:rgba(255,255,255,.6)}
+.hero .stein--stahl{background:rgba(172,176,176,.72);border-color:rgba(255,255,255,.7)}
+.hero .stein img{filter:none}
+body:has(.hero) .nav:not(.scrolled):not(.menu-open){color:var(--hell-ink)}
+body:has(.hero) .nav:not(.scrolled):not(.menu-open)::before{background:linear-gradient(rgba(240,245,249,.8),rgba(240,245,249,0))}
+body:has(.hero) .nav:not(.scrolled):not(.menu-open) :is(.nav__in>a,.nav__in>a *,.nav__links a,.burger,button){color:var(--hell-ink)}
+body:has(.hero) .nav:not(.scrolled):not(.menu-open) .burger span{background:var(--hell-ink)}
+body:has(.hero) .nav:not(.scrolled):not(.menu-open) .lang{border-color:rgba(11,16,22,.4)!important}
+body:has(.hero) .nav:not(.scrolled):not(.menu-open) .burger{border-color:rgba(11,16,22,.4)}
+body:has(.hero) .nav:not(.scrolled):not(.menu-open) .nav__links a[aria-current]{border-bottom-color:#1f4a73}
+@media (max-width:900px){.hero__bg::after{background:linear-gradient(180deg,rgba(240,245,249,.6) 0%,rgba(240,245,249,.3) 24%,rgba(240,245,249,.8) 46%,rgba(240,245,249,.8) 82%,rgba(240,245,249,.55) 100%)}}
+/* ende startbild-hell */
